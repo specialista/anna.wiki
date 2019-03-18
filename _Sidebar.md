@@ -1,0 +1,1 @@
+érdekes miket ki nem lehet hozni egy kis gép nyomogatásból 
